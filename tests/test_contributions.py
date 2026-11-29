@@ -137,8 +137,13 @@ class ContributionsTests(unittest.TestCase):
             self.assertTrue(generated.startswith("User prefix\n"))
             self.assertTrue(generated.endswith("\nUser suffix\n"))
             self.assertIn("1 merged fix", generated)
-            self.assertIn("https://code.djangoproject.com/ticket/72", generated)
-            self.assertIn("Normal", generated)
+            summary = generated.split("<!-- upstream-work:start -->")[1].split(
+                "<!-- upstream-work:end -->"
+            )[0]
+            self.assertIn("[django/django]", summary)
+            self.assertNotIn("Django ticket severities", summary)
+            self.assertNotIn("https://code.djangoproject.com/ticket/72", summary)
+            self.assertNotIn("Normal", summary)
             first = feed.read_bytes()
             self.assertEqual(json.loads(first)["repositories"], repos)
             sync.refresh(root, "2026-11-02")
