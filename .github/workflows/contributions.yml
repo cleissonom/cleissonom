@@ -1,0 +1,57 @@
+name: Sync upstream contributions
+
+on:
+  pull_request:
+  schedule:
+    - cron: '23 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: Test the contribution sync
+        run: python3 -B -m unittest discover -s tests -v
+
+      - name: Verify the live contribution feed
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/sync_contributions.py
+
+  sync:
+    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
+    concurrency: sync-upstream-contributions
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Test the contribution sync
+        run: python3 -B -m unittest discover -s tests -v
+
+      - name: Refresh GitHub and Django Trac data
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/sync_contributions.py
+
+      - name: Publish changed contributions
+        run: |
+          git add -- README.md contributions.json
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh upstream contributions'
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"

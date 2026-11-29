@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "starsCheckedAt": "2026-11-29",
+  "repositories": [
+    {
+      "name": "django/django",
+      "stars": 91815,
+      "pullRequests": [
+        {
+          "number": 22332,
+          "title": "Fixed #37531 -- Preserved ordering of sliced querysets in model formsets.",
+          "url": "https://github.com/django/django/pull/22332",
+          "mergedAt": "2026-11-26T14:11:53Z",
+          "tickets": [
+            {
+              "number": 37531,
+              "severity": "Release blocker"
+            }
+          ]
+        },
+        {
+          "number": 22333,
+          "title": "Fixed #37536 -- Skipped deferred foreign keys in automatic admin changelist joins.",
+          "url": "https://github.com/django/django/pull/22333",
+          "mergedAt": "2026-11-26T10:41:24Z",
+          "tickets": [
+            {
+              "number": 37536,
+              "severity": "Release blocker"
+            }
+          ]
+        },
+        {
+          "number": 22322,
+          "title": "Fixed #37530, #37518 -- Fixed raw block closing tag matching for comment and verbatim tags.",
+          "url": "https://github.com/django/django/pull/22322",
+          "mergedAt": "2026-11-23T14:43:19Z",
+          "tickets": [
+            {
+              "number": 37530,
+              "severity": "Release blocker"
+            },
+            {
+              "number": 37518,
+              "severity": "Release blocker"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "aws-powertools/powertools-lambda-python",
+      "stars": 3306,
+      "pullRequests": [
+        {
+          "number": 8876,
+          "title": "fix(event_handler): send cookie Expires in GMT with English day and month names",
+          "url": "https://github.com/aws-powertools/powertools-lambda-python/pull/8876",
+          "mergedAt": "2026-11-25T13:07:17Z",
+          "tickets": []
+        }
+      ]
+    },
+    {
+      "name": "Netflix-Skunkworks/service-capacity-modeling",
+      "stars": 96,
+      "pullRequests": [
+        {
+          "number": 373,
+          "title": "Honor hardware filters in mean and percentile plans",
+          "url": "https://github.com/Netflix-Skunkworks/service-capacity-modeling/pull/373",
+          "mergedAt": "2026-11-24T05:20:39Z",
+          "tickets": []
+        }
+      ]
+    }
+  ]
+}
