@@ -1,7 +1,6 @@
 """Refresh the public contribution feed and its GitHub profile summary."""
 
 import csv
-import html
 import io
 import json
 import os
@@ -212,35 +211,17 @@ def collect():
     )
 
 
-def markdown_label(text: str) -> str:
-    return re.sub(
-        r"([\\`*_{}\[\]()#+.!|~-])", r"\\\1", html.escape(" ".join(text.split()))
-    )
-
-
 def profile_summary(repositories):
     rows = ["| | Repository | Merged PRs | Stars |", "| :---: | --- | :---: | :---: |"]
-    ticket_rows = []
     for repo in repositories:
         name = repo["name"]
         url = f"https://github.com/{name}"
         merged = f"{url}/pulls?q=is%3Apr+is%3Amerged+author%3A{AUTHOR}"
-        pulls = repo["pullRequests"]
+        count = len(repo["pullRequests"])
         rows.append(
-            f"| {LOGOS.get(name.lower(), '')} | [{name}]({url}) | [{len(pulls)}]({merged}) "
+            f"| {LOGOS.get(name.lower(), '')} | [{name}]({url}) | [{count}]({merged}) "
             f"| ![{name} stars](https://img.shields.io/github/stars/{name}?style=social) |"
         )
-        for pr in pulls:
-            links = [
-                f"[#{t['number']} · {markdown_label(t['severity'])}]({TRAC}{t['number']})"
-                for t in pr["tickets"]
-            ]
-            if links:
-                ticket_rows.append(
-                    f"- [PR #{pr['number']}]({pr['url']}) · " + ", ".join(links)
-                )
-    if ticket_rows:
-        rows.extend(["", "**Django ticket severities**", "", *ticket_rows])
     return "\n".join(rows)
 
 

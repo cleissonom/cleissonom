@@ -30,12 +30,6 @@ The six Labs projects also share the [CI and release workflows](https://github.c
 | <img src="assets/aws.webp#gh-light-mode-only" alt="AWS" width="45"><img src="assets/aws-dark.webp#gh-dark-mode-only" alt="AWS" width="45"> | [aws-powertools/powertools-lambda-python](https://github.com/aws-powertools/powertools-lambda-python) | [1](https://github.com/aws-powertools/powertools-lambda-python/pulls?q=is%3Apr+is%3Amerged+author%3Acleissonom) | ![aws-powertools/powertools-lambda-python stars](https://img.shields.io/github/stars/aws-powertools/powertools-lambda-python?style=social) |
 | <img src="assets/netflix.webp" alt="Netflix" width="20"> | [Netflix-Skunkworks/service-capacity-modeling](https://github.com/Netflix-Skunkworks/service-capacity-modeling) | [1](https://github.com/Netflix-Skunkworks/service-capacity-modeling/pulls?q=is%3Apr+is%3Amerged+author%3Acleissonom) | ![Netflix-Skunkworks/service-capacity-modeling stars](https://img.shields.io/github/stars/Netflix-Skunkworks/service-capacity-modeling?style=social) |
 
-**Django ticket severities**
-
-- [PR #22332](https://github.com/django/django/pull/22332) · [#37531 · Release blocker](https://code.djangoproject.com/ticket/37531)
-- [PR #22333](https://github.com/django/django/pull/22333) · [#37536 · Release blocker](https://code.djangoproject.com/ticket/37536)
-- [PR #22322](https://github.com/django/django/pull/22322) · [#37530 · Release blocker](https://code.djangoproject.com/ticket/37530), [#37518 · Release blocker](https://code.djangoproject.com/ticket/37518)
-
 <!-- upstream-work:end -->
 
 <!-- Official artwork used to identify upstream projects
