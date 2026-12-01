@@ -4,7 +4,7 @@
   "repositories": [
     {
       "name": "zed-industries/zed",
-      "stars": 96120,
+      "stars": 96142,
       "pullRequests": [
         {
           "number": 67428,
@@ -17,20 +17,8 @@
     },
     {
       "name": "django/django",
-      "stars": 91860,
+      "stars": 91864,
       "pullRequests": [
-        {
-          "number": 22332,
-          "title": "Fixed #37531 -- Preserved ordering of sliced querysets in model formsets.",
-          "url": "https://github.com/django/django/pull/22332",
-          "mergedAt": "2026-11-26T14:11:53Z",
-          "tickets": [
-            {
-              "number": 37531,
-              "severity": "Normal"
-            }
-          ]
-        },
         {
           "number": 22333,
           "title": "Fixed #37536 -- Skipped deferred foreign keys in automatic admin changelist joins.",
@@ -39,7 +27,7 @@
           "tickets": [
             {
               "number": 37536,
-              "severity": "Release blocker"
+              "severity": "Normal"
             }
           ]
         },

@@ -12,7 +12,11 @@ from urllib.request import Request, urlopen
 
 AUTHOR = "cleissonom"
 OWNERS = {AUTHOR, "cleisson-labs", "auditstream"}
-EXCLUDED = {("solrachix/ask-me-bro", 1)}
+EXCLUDED = {
+    ("solrachix/ask-me-bro", 1),
+    # Django reverted this change in c2478276 (main) and 9f7d4fe (stable/6.1.x).
+    ("django/django", 22332),
+}
 DJANGO = "django/django"
 TRAC = "https://code.djangoproject.com/ticket/"
 
