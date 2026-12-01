@@ -4,7 +4,7 @@
   "repositories": [
     {
       "name": "zed-industries/zed",
-      "stars": 96142,
+      "stars": 96147,
       "pullRequests": [
         {
           "number": 67428,
@@ -17,20 +17,8 @@
     },
     {
       "name": "django/django",
-      "stars": 91864,
+      "stars": 91866,
       "pullRequests": [
-        {
-          "number": 22333,
-          "title": "Fixed #37536 -- Skipped deferred foreign keys in automatic admin changelist joins.",
-          "url": "https://github.com/django/django/pull/22333",
-          "mergedAt": "2026-11-26T10:41:24Z",
-          "tickets": [
-            {
-              "number": 37536,
-              "severity": "Normal"
-            }
-          ]
-        },
         {
           "number": 22322,
           "title": "Fixed #37530, #37518 -- Fixed raw block closing tag matching for comment and verbatim tags.",

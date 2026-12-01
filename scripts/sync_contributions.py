@@ -16,6 +16,8 @@ EXCLUDED = {
     ("solrachix/ask-me-bro", 1),
     # Django reverted this change in c2478276 (main) and 9f7d4fe (stable/6.1.x).
     ("django/django", 22332),
+    # Django reverted this change in 2f3b1ef1 (main) and ec33fea (stable/6.1.x).
+    ("django/django", 22333),
 }
 DJANGO = "django/django"
 TRAC = "https://code.djangoproject.com/ticket/"
