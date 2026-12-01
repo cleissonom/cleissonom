@@ -49,6 +49,7 @@ class ContributionsTests(unittest.TestCase):
             pull("owner/private", 4, visibility="PRIVATE"),
             pull("solrachix/ask-me-bro", 1),
             pull("django/django", 22332),
+            pull("django/django", 22333),
         ]
         selected = [
             django,
@@ -61,8 +62,8 @@ class ContributionsTests(unittest.TestCase):
                 sync,
                 "github_page",
                 side_effect=[
-                    connection(excluded, 9, "page-two"),
-                    connection(selected, 9),
+                    connection(excluded, 10, "page-two"),
+                    connection(selected, 10),
                 ],
             ) as github,
             patch.object(
