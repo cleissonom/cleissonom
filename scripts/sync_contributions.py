@@ -211,7 +211,11 @@ def collect():
         )
     return sorted(
         repositories.values(),
-        key=lambda repo: (-len(repo["pullRequests"]), repo["name"].lower()),
+        key=lambda repo: (
+            -repo["stars"],
+            -len(repo["pullRequests"]),
+            repo["name"].lower(),
+        ),
     )
 
 

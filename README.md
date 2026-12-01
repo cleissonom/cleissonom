@@ -26,10 +26,10 @@ The six Labs projects also share the [CI and release workflows](https://github.c
 
 | | Repository | Merged PRs | Stars |
 | :---: | --- | :---: | :---: |
+| <img src="assets/zed.webp#gh-light-mode-only" alt="Zed" width="60"><img src="assets/zed-dark.webp#gh-dark-mode-only" alt="Zed" width="60"> | [zed-industries/zed](https://github.com/zed-industries/zed) | [1](https://github.com/zed-industries/zed/pulls?q=is%3Apr+is%3Amerged+author%3Acleissonom) | ![zed-industries/zed stars](https://img.shields.io/github/stars/zed-industries/zed?style=social) |
 | <img src="assets/django.webp#gh-light-mode-only" alt="Django" width="60"><img src="assets/django-dark.webp#gh-dark-mode-only" alt="Django" width="60"> | [django/django](https://github.com/django/django) | [3](https://github.com/django/django/pulls?q=is%3Apr+is%3Amerged+author%3Acleissonom) | ![django/django stars](https://img.shields.io/github/stars/django/django?style=social) |
 | <img src="assets/aws.webp#gh-light-mode-only" alt="AWS" width="45"><img src="assets/aws-dark.webp#gh-dark-mode-only" alt="AWS" width="45"> | [aws-powertools/powertools-lambda-python](https://github.com/aws-powertools/powertools-lambda-python) | [1](https://github.com/aws-powertools/powertools-lambda-python/pulls?q=is%3Apr+is%3Amerged+author%3Acleissonom) | ![aws-powertools/powertools-lambda-python stars](https://img.shields.io/github/stars/aws-powertools/powertools-lambda-python?style=social) |
 | <img src="assets/netflix.webp" alt="Netflix" width="20"> | [Netflix-Skunkworks/service-capacity-modeling](https://github.com/Netflix-Skunkworks/service-capacity-modeling) | [1](https://github.com/Netflix-Skunkworks/service-capacity-modeling/pulls?q=is%3Apr+is%3Amerged+author%3Acleissonom) | ![Netflix-Skunkworks/service-capacity-modeling stars](https://img.shields.io/github/stars/Netflix-Skunkworks/service-capacity-modeling?style=social) |
-| <img src="assets/zed.webp#gh-light-mode-only" alt="Zed" width="60"><img src="assets/zed-dark.webp#gh-dark-mode-only" alt="Zed" width="60"> | [zed-industries/zed](https://github.com/zed-industries/zed) | [1](https://github.com/zed-industries/zed/pulls?q=is%3Apr+is%3Amerged+author%3Acleissonom) | ![zed-industries/zed stars](https://img.shields.io/github/stars/zed-industries/zed?style=social) |
 
 <!-- upstream-work:end -->
 
