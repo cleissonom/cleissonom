@@ -156,3 +156,22 @@ class ContributionsTests(unittest.TestCase):
                 sync.refresh(root, "2026-11-03")
             self.assertEqual(feed.read_bytes(), first)
             self.assertEqual(profile.read_text(), generated)
+
+    def test_profile_logos_include_zed_and_reference_existing_assets(self):
+        root = Path(__file__).resolve().parents[1]
+        summary = sync.profile_summary(
+            [
+                {
+                    "name": "zed-industries/zed",
+                    "stars": 96000,
+                    "pullRequests": [pull("zed-industries/zed", 67428)],
+                }
+            ]
+        )
+        self.assertIn('src="assets/zed.webp#gh-light-mode-only"', summary)
+        self.assertIn('src="assets/zed-dark.webp#gh-dark-mode-only"', summary)
+        for repo, markup in sync.LOGOS.items():
+            for src in sync.re.findall(r'src="([^"#]+)', markup):
+                self.assertTrue(
+                    (root / src).is_file(), f"Missing logo asset {src} for {repo}"
+                )

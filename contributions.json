@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "starsCheckedAt": "2026-11-30",
+  "starsCheckedAt": "2026-12-01",
   "repositories": [
     {
       "name": "django/django",
-      "stars": 91840,
+      "stars": 91860,
       "pullRequests": [
         {
           "number": 22332,
@@ -14,7 +14,7 @@
           "tickets": [
             {
               "number": 37531,
-              "severity": "Release blocker"
+              "severity": "Normal"
             }
           ]
         },
@@ -70,6 +70,19 @@
           "title": "Honor hardware filters in mean and percentile plans",
           "url": "https://github.com/Netflix-Skunkworks/service-capacity-modeling/pull/373",
           "mergedAt": "2026-11-24T05:20:39Z",
+          "tickets": []
+        }
+      ]
+    },
+    {
+      "name": "zed-industries/zed",
+      "stars": 96119,
+      "pullRequests": [
+        {
+          "number": 67428,
+          "title": "Respect indentation settings when organizing imports with vtsls",
+          "url": "https://github.com/zed-industries/zed/pull/67428",
+          "mergedAt": "2026-12-01T13:39:27Z",
           "tickets": []
         }
       ]
