@@ -48,6 +48,7 @@ class ContributionsTests(unittest.TestCase):
             pull("AuditStream/demo", 3),
             pull("owner/private", 4, visibility="PRIVATE"),
             pull("solrachix/ask-me-bro", 1),
+            pull("django/django", 22332),
         ]
         selected = [
             django,
@@ -60,8 +61,8 @@ class ContributionsTests(unittest.TestCase):
                 sync,
                 "github_page",
                 side_effect=[
-                    connection(excluded, 8, "page-two"),
-                    connection(selected, 8),
+                    connection(excluded, 9, "page-two"),
+                    connection(selected, 9),
                 ],
             ) as github,
             patch.object(
@@ -77,6 +78,7 @@ class ContributionsTests(unittest.TestCase):
         self.assertEqual(
             set(by_name), {"django/django", "future/repository", "solrachix/ask-me-bro"}
         )
+        self.assertEqual([pr["number"] for pr in by_name["django/django"]], [123])
         self.assertEqual(
             by_name["django/django"][0]["tickets"],
             [{"number": n, "severity": levels[n]} for n in levels],
