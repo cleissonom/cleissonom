@@ -7,7 +7,9 @@ from unittest.mock import patch
 from scripts import sync_contributions as sync
 
 
-def pull(repository, number, *, title="A fix", body="", visibility="PUBLIC"):
+def pull(
+    repository, number, *, title="A fix", body="", visibility="PUBLIC", stars=13
+):
     return {
         "number": number,
         "title": title,
@@ -16,7 +18,7 @@ def pull(repository, number, *, title="A fix", body="", visibility="PUBLIC"):
         "mergedAt": "2026-11-26T10:41:24Z",
         "repository": {
             "nameWithOwner": repository,
-            "stargazerCount": 13,
+            "stargazerCount": stars,
             "visibility": visibility,
         },
     }
@@ -156,3 +158,37 @@ class ContributionsTests(unittest.TestCase):
                 sync.refresh(root, "2026-11-03")
             self.assertEqual(feed.read_bytes(), first)
             self.assertEqual(profile.read_text(), generated)
+
+    def test_profile_logos_include_zed_and_reference_existing_assets(self):
+        root = Path(__file__).resolve().parents[1]
+        summary = sync.profile_summary(
+            [
+                {
+                    "name": "zed-industries/zed",
+                    "stars": 96000,
+                    "pullRequests": [pull("zed-industries/zed", 67428)],
+                }
+            ]
+        )
+        self.assertIn('src="assets/zed.webp#gh-light-mode-only"', summary)
+        self.assertIn('src="assets/zed-dark.webp#gh-dark-mode-only"', summary)
+        for repo, markup in sync.LOGOS.items():
+            for src in sync.re.findall(r'src="([^"#]+)', markup):
+                self.assertTrue(
+                    (root / src).is_file(), f"Missing logo asset {src} for {repo}"
+                )
+
+    def test_repositories_are_sorted_by_stars_descending(self):
+        nodes = [
+            pull("low/many-prs", 1, stars=100),
+            pull("low/many-prs", 2, stars=100),
+            pull("mid/repo", 1, stars=5000),
+            pull("high/single-pr", 1, stars=96000),
+            pull("tie/beta", 1, stars=5000),
+        ]
+        with patch.object(sync, "github_page", return_value=connection(nodes)):
+            repos = sync.collect()
+        self.assertEqual(
+            [repo["name"] for repo in repos],
+            ["high/single-pr", "mid/repo", "tie/beta", "low/many-prs"],
+        )

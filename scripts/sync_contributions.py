@@ -51,6 +51,10 @@ LOGOS = {
         '<img src="assets/aws-dark.webp#gh-dark-mode-only" alt="AWS" width="45">'
     ),
     "netflix-skunkworks/service-capacity-modeling": '<img src="assets/netflix.webp" alt="Netflix" width="20">',
+    "zed-industries/zed": (
+        '<img src="assets/zed.webp#gh-light-mode-only" alt="Zed" width="60">'
+        '<img src="assets/zed-dark.webp#gh-dark-mode-only" alt="Zed" width="60">'
+    ),
 }
 TITLE_TICKETS = re.compile(
     r"^(?:\[[^\]\n]+\]\s*)?(?:Fixed|Fixes|Refs)\s+"
@@ -207,7 +211,11 @@ def collect():
         )
     return sorted(
         repositories.values(),
-        key=lambda repo: (-len(repo["pullRequests"]), repo["name"].lower()),
+        key=lambda repo: (
+            -repo["stars"],
+            -len(repo["pullRequests"]),
+            repo["name"].lower(),
+        ),
     )
 
 
