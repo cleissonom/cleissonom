@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "starsCheckedAt": "2026-12-01",
+  "starsCheckedAt": "2026-12-02",
   "repositories": [
     {
       "name": "zed-industries/zed",
-      "stars": 96147,
+      "stars": 96165,
       "pullRequests": [
         {
           "number": 67428,
@@ -17,7 +17,7 @@
     },
     {
       "name": "django/django",
-      "stars": 91866,
+      "stars": 91870,
       "pullRequests": [
         {
           "number": 22322,
