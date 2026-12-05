@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "starsCheckedAt": "2026-12-04",
+  "starsCheckedAt": "2026-12-05",
   "repositories": [
     {
       "name": "zed-industries/zed",
-      "stars": 96377,
+      "stars": 96428,
       "pullRequests": [
         {
           "number": 67428,
@@ -17,7 +17,7 @@
     },
     {
       "name": "django/django",
-      "stars": 91570,
+      "stars": 91269,
       "pullRequests": [
         {
           "number": 22322,
@@ -39,7 +39,7 @@
     },
     {
       "name": "aws-powertools/powertools-lambda-python",
-      "stars": 3304,
+      "stars": 3303,
       "pullRequests": [
         {
           "number": 8876,
