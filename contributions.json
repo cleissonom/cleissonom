@@ -4,7 +4,7 @@
   "repositories": [
     {
       "name": "zed-industries/zed",
-      "stars": 96454,
+      "stars": 96458,
       "pullRequests": [
         {
           "number": 67428,
@@ -17,7 +17,7 @@
     },
     {
       "name": "django/django",
-      "stars": 91281,
+      "stars": 91289,
       "pullRequests": [
         {
           "number": 22322,
@@ -39,7 +39,7 @@
     },
     {
       "name": "pytest-dev/pytest",
-      "stars": 14909,
+      "stars": 14913,
       "pullRequests": [
         {
           "number": 15418,
