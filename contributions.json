@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "starsCheckedAt": "2026-12-05",
+  "starsCheckedAt": "2026-12-06",
   "repositories": [
     {
       "name": "zed-industries/zed",
-      "stars": 96428,
+      "stars": 96454,
       "pullRequests": [
         {
           "number": 67428,
@@ -17,7 +17,7 @@
     },
     {
       "name": "django/django",
-      "stars": 91269,
+      "stars": 91281,
       "pullRequests": [
         {
           "number": 22322,
@@ -34,6 +34,19 @@
               "severity": "Release blocker"
             }
           ]
+        }
+      ]
+    },
+    {
+      "name": "pytest-dev/pytest",
+      "stars": 14909,
+      "pullRequests": [
+        {
+          "number": 15418,
+          "title": "Exclude patch.multiple keyword arguments from fixture requests",
+          "url": "https://github.com/pytest-dev/pytest/pull/15418",
+          "mergedAt": "2026-12-05T22:05:58Z",
+          "tickets": []
         }
       ]
     },

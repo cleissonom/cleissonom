@@ -162,7 +162,7 @@ class ContributionsTests(unittest.TestCase):
             self.assertEqual(feed.read_bytes(), first)
             self.assertEqual(profile.read_text(), generated)
 
-    def test_profile_logos_include_zed_and_reference_existing_assets(self):
+    def test_profile_logos_include_zed_and_pytest_and_reference_existing_assets(self):
         root = Path(__file__).resolve().parents[1]
         summary = sync.profile_summary(
             [
@@ -170,11 +170,17 @@ class ContributionsTests(unittest.TestCase):
                     "name": "zed-industries/zed",
                     "stars": 96000,
                     "pullRequests": [pull("zed-industries/zed", 67428)],
-                }
+                },
+                {
+                    "name": "pytest-dev/pytest",
+                    "stars": 14900,
+                    "pullRequests": [pull("pytest-dev/pytest", 15418)],
+                },
             ]
         )
         self.assertIn('src="assets/zed.webp#gh-light-mode-only"', summary)
         self.assertIn('src="assets/zed-dark.webp#gh-dark-mode-only"', summary)
+        self.assertIn('src="assets/pytest.webp"', summary)
         for repo, markup in sync.LOGOS.items():
             for src in sync.re.findall(r'src="([^"#]+)', markup):
                 self.assertTrue(
