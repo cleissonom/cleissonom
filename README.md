@@ -8,7 +8,7 @@ I build backend services with Python, Node.js and PostgreSQL, and run them on AW
 
 ## Open source
 
-| **6 public projects** | **4 native builds** | <!-- upstream-count:start -->**5 merged fixes**<!-- upstream-count:end --> |
+| **6 public projects** | **4 native builds** | <!-- upstream-count:start -->**6 merged fixes**<!-- upstream-count:end --> |
 | :---: | :---: | :---: |
 | [Cleisson Labs](https://github.com/cleisson-labs) | [devimg v0.2.8](https://github.com/cleisson-labs/devimg/releases/tag/v0.2.8) | [Selected upstream work](#fixes-i-contributed-upstream) |
 
@@ -26,6 +26,7 @@ The six Labs projects also share the [CI and release workflows](https://github.c
 
 | | Repository | Merged PRs | Stars |
 | :---: | --- | :---: | :---: |
+|  | [nodejs/node](https://github.com/nodejs/node) | [1](https://github.com/nodejs/node/pulls?q=is%3Apr+is%3Amerged+author%3Acleissonom) | ![nodejs/node stars](https://img.shields.io/github/stars/nodejs/node?style=social) |
 | <img src="assets/zed.webp#gh-light-mode-only" alt="Zed" width="60"><img src="assets/zed-dark.webp#gh-dark-mode-only" alt="Zed" width="60"> | [zed-industries/zed](https://github.com/zed-industries/zed) | [1](https://github.com/zed-industries/zed/pulls?q=is%3Apr+is%3Amerged+author%3Acleissonom) | ![zed-industries/zed stars](https://img.shields.io/github/stars/zed-industries/zed?style=social) |
 | <img src="assets/django.webp#gh-light-mode-only" alt="Django" width="60"><img src="assets/django-dark.webp#gh-dark-mode-only" alt="Django" width="60"> | [django/django](https://github.com/django/django) | [1](https://github.com/django/django/pulls?q=is%3Apr+is%3Amerged+author%3Acleissonom) | ![django/django stars](https://img.shields.io/github/stars/django/django?style=social) |
 | <img src="assets/pytest.webp" alt="pytest" width="40"> | [pytest-dev/pytest](https://github.com/pytest-dev/pytest) | [1](https://github.com/pytest-dev/pytest/pulls?q=is%3Apr+is%3Amerged+author%3Acleissonom) | ![pytest-dev/pytest stars](https://img.shields.io/github/stars/pytest-dev/pytest?style=social) |

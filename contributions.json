@@ -1,10 +1,23 @@
 {
   "version": 1,
-  "starsCheckedAt": "2026-12-06",
+  "starsCheckedAt": "2026-12-07",
   "repositories": [
     {
+      "name": "nodejs/node",
+      "stars": 123644,
+      "pullRequests": [
+        {
+          "number": 67760,
+          "title": "doc: clarify how StringDecoder.end() handles incomplete input",
+          "url": "https://github.com/nodejs/node/pull/67760",
+          "mergedAt": "2026-12-06T18:57:56Z",
+          "tickets": []
+        }
+      ]
+    },
+    {
       "name": "zed-industries/zed",
-      "stars": 96458,
+      "stars": 96516,
       "pullRequests": [
         {
           "number": 67428,
@@ -17,7 +30,7 @@
     },
     {
       "name": "django/django",
-      "stars": 91289,
+      "stars": 91330,
       "pullRequests": [
         {
           "number": 22322,
@@ -39,7 +52,7 @@
     },
     {
       "name": "pytest-dev/pytest",
-      "stars": 14913,
+      "stars": 14929,
       "pullRequests": [
         {
           "number": 15418,
@@ -52,7 +65,7 @@
     },
     {
       "name": "aws-powertools/powertools-lambda-python",
-      "stars": 3303,
+      "stars": 3302,
       "pullRequests": [
         {
           "number": 8876,
