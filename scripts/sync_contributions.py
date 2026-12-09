@@ -62,6 +62,10 @@ LOGOS = {
         '<img src="assets/zed-dark.webp#gh-dark-mode-only" alt="Zed" width="60">'
     ),
     "pytest-dev/pytest": '<img src="assets/pytest.webp" alt="pytest" width="40">',
+    "nodejs/node": (
+        '<img src="assets/node.webp#gh-light-mode-only" alt="Node.js" width="60">'
+        '<img src="assets/node-dark.webp#gh-dark-mode-only" alt="Node.js" width="60">'
+    ),
 }
 TITLE_TICKETS = re.compile(
     r"^(?:\[[^\]\n]+\]\s*)?(?:Fixed|Fixes|Refs)\s+"

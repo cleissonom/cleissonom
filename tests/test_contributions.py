@@ -162,10 +162,17 @@ class ContributionsTests(unittest.TestCase):
             self.assertEqual(feed.read_bytes(), first)
             self.assertEqual(profile.read_text(), generated)
 
-    def test_profile_logos_include_zed_and_pytest_and_reference_existing_assets(self):
+    def test_profile_logos_include_nodejs_zed_and_pytest_and_reference_existing_assets(
+        self,
+    ):
         root = Path(__file__).resolve().parents[1]
         summary = sync.profile_summary(
             [
+                {
+                    "name": "nodejs/node",
+                    "stars": 123700,
+                    "pullRequests": [pull("nodejs/node", 67760)],
+                },
                 {
                     "name": "zed-industries/zed",
                     "stars": 96000,
@@ -178,6 +185,8 @@ class ContributionsTests(unittest.TestCase):
                 },
             ]
         )
+        self.assertIn('src="assets/node.webp#gh-light-mode-only"', summary)
+        self.assertIn('src="assets/node-dark.webp#gh-dark-mode-only"', summary)
         self.assertIn('src="assets/zed.webp#gh-light-mode-only"', summary)
         self.assertIn('src="assets/zed-dark.webp#gh-dark-mode-only"', summary)
         self.assertIn('src="assets/pytest.webp"', summary)

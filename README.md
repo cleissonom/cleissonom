@@ -26,7 +26,7 @@ The six Labs projects also share the [CI and release workflows](https://github.c
 
 | | Repository | Merged PRs | Stars |
 | :---: | --- | :---: | :---: |
-|  | [nodejs/node](https://github.com/nodejs/node) | [1](https://github.com/nodejs/node/pulls?q=is%3Apr+is%3Amerged+author%3Acleissonom) | ![nodejs/node stars](https://img.shields.io/github/stars/nodejs/node?style=social) |
+| <img src="assets/node.webp#gh-light-mode-only" alt="Node.js" width="60"><img src="assets/node-dark.webp#gh-dark-mode-only" alt="Node.js" width="60"> | [nodejs/node](https://github.com/nodejs/node) | [1](https://github.com/nodejs/node/pulls?q=is%3Apr+is%3Amerged+author%3Acleissonom) | ![nodejs/node stars](https://img.shields.io/github/stars/nodejs/node?style=social) |
 | <img src="assets/zed.webp#gh-light-mode-only" alt="Zed" width="60"><img src="assets/zed-dark.webp#gh-dark-mode-only" alt="Zed" width="60"> | [zed-industries/zed](https://github.com/zed-industries/zed) | [1](https://github.com/zed-industries/zed/pulls?q=is%3Apr+is%3Amerged+author%3Acleissonom) | ![zed-industries/zed stars](https://img.shields.io/github/stars/zed-industries/zed?style=social) |
 | <img src="assets/django.webp#gh-light-mode-only" alt="Django" width="60"><img src="assets/django-dark.webp#gh-dark-mode-only" alt="Django" width="60"> | [django/django](https://github.com/django/django) | [1](https://github.com/django/django/pulls?q=is%3Apr+is%3Amerged+author%3Acleissonom) | ![django/django stars](https://img.shields.io/github/stars/django/django?style=social) |
 | <img src="assets/pytest.webp" alt="pytest" width="40"> | [pytest-dev/pytest](https://github.com/pytest-dev/pytest) | [1](https://github.com/pytest-dev/pytest/pulls?q=is%3Apr+is%3Amerged+author%3Acleissonom) | ![pytest-dev/pytest stars](https://img.shields.io/github/stars/pytest-dev/pytest?style=social) |
@@ -41,4 +41,5 @@ Netflix symbol https://about.netflix.com/en/company-assets
 AWS logos https://press.aboutamazon.com/logos?p=3 and https://a0.awsstatic.com/libra-css/images/logos/aws_smile-header-desktop-en-white_59x35@2x.png
 Zed wordmarks https://zed.dev/brand
 pytest logo https://github.com/pytest-dev/pytest/blob/main/doc/en/img/pytest_logo_curves.svg
+Node.js horizontal logos https://nodejs.org/en/about/branding
 -->
