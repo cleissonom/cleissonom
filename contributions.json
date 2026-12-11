@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "starsCheckedAt": "2026-12-10",
+  "starsCheckedAt": "2026-12-11",
   "repositories": [
     {
       "name": "nodejs/node",
-      "stars": 123719,
+      "stars": 123655,
       "pullRequests": [
         {
           "number": 67760,
@@ -17,7 +17,7 @@
     },
     {
       "name": "zed-industries/zed",
-      "stars": 96668,
+      "stars": 96634,
       "pullRequests": [
         {
           "number": 67428,
@@ -30,7 +30,7 @@
     },
     {
       "name": "django/django",
-      "stars": 91303,
+      "stars": 91315,
       "pullRequests": [
         {
           "number": 22322,
@@ -52,7 +52,7 @@
     },
     {
       "name": "pytest-dev/pytest",
-      "stars": 14955,
+      "stars": 14963,
       "pullRequests": [
         {
           "number": 15418,
