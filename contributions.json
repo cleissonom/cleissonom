@@ -4,7 +4,7 @@
   "repositories": [
     {
       "name": "nodejs/node",
-      "stars": 122504,
+      "stars": 122510,
       "pullRequests": [
         {
           "number": 67760,
@@ -17,8 +17,15 @@
     },
     {
       "name": "zed-industries/zed",
-      "stars": 96983,
+      "stars": 97017,
       "pullRequests": [
+        {
+          "number": 68289,
+          "title": "dev_container: Fail startup when initializeCommand exits non-zero",
+          "url": "https://github.com/zed-industries/zed/pull/68289",
+          "mergedAt": "2026-12-16T13:11:51Z",
+          "tickets": []
+        },
         {
           "number": 67428,
           "title": "Respect indentation settings when organizing imports with vtsls",
@@ -30,7 +37,7 @@
     },
     {
       "name": "django/django",
-      "stars": 90134,
+      "stars": 90144,
       "pullRequests": [
         {
           "number": 22322,
@@ -52,7 +59,7 @@
     },
     {
       "name": "pytest-dev/pytest",
-      "stars": 14887,
+      "stars": 14893,
       "pullRequests": [
         {
           "number": 15418,
