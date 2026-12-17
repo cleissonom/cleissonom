@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "starsCheckedAt": "2026-12-16",
+  "starsCheckedAt": "2026-12-17",
   "repositories": [
     {
       "name": "nodejs/node",
-      "stars": 122513,
+      "stars": 122539,
       "pullRequests": [
         {
           "number": 67760,
@@ -17,8 +17,15 @@
     },
     {
       "name": "zed-industries/zed",
-      "stars": 97035,
+      "stars": 97088,
       "pullRequests": [
+        {
+          "number": 68330,
+          "title": "dev_container: Quote feature option values in devcontainer-features.env",
+          "url": "https://github.com/zed-industries/zed/pull/68330",
+          "mergedAt": "2026-12-17T07:29:59Z",
+          "tickets": []
+        },
         {
           "number": 68289,
           "title": "dev_container: Fail startup when initializeCommand exits non-zero",
@@ -37,7 +44,7 @@
     },
     {
       "name": "django/django",
-      "stars": 90147,
+      "stars": 90169,
       "pullRequests": [
         {
           "number": 22322,
@@ -59,7 +66,7 @@
     },
     {
       "name": "pytest-dev/pytest",
-      "stars": 14893,
+      "stars": 14901,
       "pullRequests": [
         {
           "number": 15418,
@@ -72,7 +79,7 @@
     },
     {
       "name": "aws-powertools/powertools-lambda-python",
-      "stars": 3303,
+      "stars": 3304,
       "pullRequests": [
         {
           "number": 8876,
