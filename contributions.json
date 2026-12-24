@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "starsCheckedAt": "2026-12-23",
+  "starsCheckedAt": "2026-12-24",
   "repositories": [
     {
       "name": "nodejs/node",
-      "stars": 122689,
+      "stars": 122574,
       "pullRequests": [
         {
           "number": 67760,
@@ -17,7 +17,7 @@
     },
     {
       "name": "zed-industries/zed",
-      "stars": 97471,
+      "stars": 97543,
       "pullRequests": [
         {
           "number": 68330,
@@ -44,7 +44,7 @@
     },
     {
       "name": "django/django",
-      "stars": 90317,
+      "stars": 90226,
       "pullRequests": [
         {
           "number": 22322,
@@ -66,7 +66,7 @@
     },
     {
       "name": "pytest-dev/pytest",
-      "stars": 15015,
+      "stars": 15031,
       "pullRequests": [
         {
           "number": 15572,
@@ -86,7 +86,7 @@
     },
     {
       "name": "aws-powertools/powertools-lambda-python",
-      "stars": 3307,
+      "stars": 3308,
       "pullRequests": [
         {
           "number": 8916,
