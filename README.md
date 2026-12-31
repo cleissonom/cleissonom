@@ -1,10 +1,10 @@
 # Cleisson de Oliveira Moura
 
-**Senior Software Engineer · Brazil** · [cleisson.com](https://www.cleisson.com/en-US) · [LinkedIn](https://linkedin.cleisson.com)
+**Lead Software Engineer · Brazil** · [cleisson.com](https://www.cleisson.com/en-US) · [LinkedIn](https://linkedin.cleisson.com)
 
-I build backend services with Python, Node.js and PostgreSQL, and run them on AWS with Docker and Kubernetes. I also write command-line tools in Rust and C to solve problems I run into as a developer.
+I lead backend, platform, and AI systems built with Python, TypeScript, and PostgreSQL on AWS and Kubernetes — focusing on distributed systems, observability (OpenTelemetry), and engineering standards across multi-service architectures. I also build open-source CLI and developer tools in Rust and C.
 
-[Projects](https://www.cleisson.com/en-US/projects) · [Contributions](https://www.cleisson.com/en-US/contributions) · [Experience](https://www.cleisson.com/en-US/experience) · [Blog](https://www.cleisson.com/en-US/blog)
+[Projects](https://www.cleisson.com/en-US/projects) · [Contributions](https://www.cleisson.com/en-US/contributions) · [Experience](https://www.cleisson.com/en-US/experience) · [Resume](https://www.cleisson.com/en-US/resume) · [Blog](https://www.cleisson.com/en-US/blog)
 
 ## Open source
 
